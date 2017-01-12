@@ -1,1 +1,1 @@
-užívateľská dokumentácia
+Upozornenie: Toto zariadenie nie je vhodné pre deti to 15 rokov. Neprikladajte zdroje magnetického poľa silnejšie ako 10gaussov k žiadnej časti robota.

@@ -12,3 +12,5 @@ Vitajte vo wiki projektu vrs_projekt_bug0! Táto wiki obsahuje programátorskú 
 ![Robot bug0 z predu.](http://robotics.smadas.net/bug0robot/bug0robotFront.jpg)
 
 Upozornenie: Toto zariadenie nie je vhodné pre deti do 15 rokov. Neprikladajte zdroje magnetického poľa silnejšie ako 10gaussov k žiadnej časti robota.
+
+Ďalšia stránka: [Špecifikácia projektu](https://github.com/Smadas/vrs_projekt_bug0/wiki/%C5%A0pecifik%C3%A1cia-projektu)

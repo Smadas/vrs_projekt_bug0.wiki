@@ -42,3 +42,5 @@ Bluetooth modul HC-06
 
 ![umiestnenie senzorov](http://robotics.smadas.net/bug0robotSenzory.jpg)
 Obrázok možností umiestnenia senzorov.
+
+Ďalšia stránka: [Návrh riešenia a rozdelenie úloh](https://github.com/Smadas/vrs_projekt_bug0/wiki/N%C3%A1vrh---V%C3%BDvojov%C3%BD-diagram-a-%C3%BAlohy-prispievate%C4%BEov)

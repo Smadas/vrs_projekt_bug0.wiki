@@ -7,7 +7,7 @@ Aktiváciou robota príkazom "x" sa robot začne pohybovať žiadaným smerom, k
 Smerovanie robota je možné kedykoľvek zmeniť príkazom "c()", kde zátvorky je možné nahradiť číslom 0 - 7. Takisto môžeme spustiť debug mód odoslaním príkazu "d", v ktorom bude robot odosielať na sériovú linku rôzne dáta.
 
 ### Protokol ovládania robota
-Pre nadviazanie spojenia s robotom je potrebné spustiť na PC serial terminal a pripojiť sa na príslušný virtuálny sériový port. Potom je tento port možné otvoriť a začať komunikáciu s robotom.
+Pre nadviazanie spojenia s robotom je potrebné spustiť na PC serial terminal a pripojiť sa na príslušný virtuálny sériový port. Potom je tento port možné otvoriť a začať komunikáciu s robotom. Robot by mal posielať v hexa formáte 0xFF, čo indikuje, že robot nie je aktivovaný. Po aktivovaný (poslaním znaku x) sa robot rozbehne a bude posielať aktuálny smer.
 
 x - aktivuj/deaktivuj robot<br>
 d - spusti debug<br>

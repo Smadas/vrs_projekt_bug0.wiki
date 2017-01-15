@@ -12,6 +12,7 @@ Pre nadviazanie spojenia s robotom je potrebné spustiť na PC serial terminal a
 x - aktivuj/deaktivuj robot<br>
 d - spusti debug<br>
 c() - zmen smerovanie robota. <br>
+<br>
 **Ovládanie smeru robota**<br>
 c0 - sever<br>
 c1 - severo-západ<br>

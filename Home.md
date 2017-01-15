@@ -8,7 +8,8 @@ Vitajte vo wiki projektu vrs_projekt_bug0! Táto wiki obsahuje programátorskú 
 * [Finálne riešenie hlavného algoritmu](https://github.com/Smadas/vrs_projekt_bug0/wiki/Hlavny-algoritmus---finalne-riesenie)
 * [Užívatelská dokumentácia](https://github.com/Smadas/vrs_projekt_bug0/wiki/U%C5%BE%C3%ADvate%C4%BEsk%C3%A1-dokument%C3%A1cia)
 
- 
+ https://youtu.be/e8D9wMnVfY8
+
 ![Robot bug0 z predu.](http://robotics.smadas.net/bug0robot/bug0robotFront.jpg)
 
 Upozornenie: Toto zariadenie nie je vhodné pre deti do 15 rokov. Neprikladajte zdroje magnetického poľa silnejšie ako 10gaussov k žiadnej časti robota.

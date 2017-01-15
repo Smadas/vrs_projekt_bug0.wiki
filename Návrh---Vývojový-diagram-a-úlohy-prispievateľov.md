@@ -23,3 +23,5 @@ void robot.goForward(int x) – pokyn robotovi, aby isiel rovno urcenou rychlost
 bool robot.turn(double angle) – robot sa bude otacat na mieste, az kym nedosiahne zadane otocenie
 bool robot.turnBack(double angle) – robot sa bude otacat spat o zadany uhol
 double robot.hasBearingError() – bude vraciat chybu v ziadaneho uhla
+
+Ďalšia stránka: [Finálne riešenie hlavného algoritmu](https://github.com/Smadas/vrs_projekt_bug0/wiki/Hlavny-algoritmus---finalne-riesenie)

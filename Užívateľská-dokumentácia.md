@@ -2,12 +2,15 @@
 
 Robot je riadaný jednočipovým mikropočítačom stm32l152RE, v ktorom je naprogramovaný firmware na základe algoritmu bug0. Tento algoritmus sa riadí na základe ultrazvukových dialkomerov, ktoré mu pomáhajú vyhnúť sa prekážkam a magnetorezistívneho kompasu, ktorý mu pomáha udržiavať smer.
 ## Správanie robota a jeho ovládanie
-Robot vykonáva príkazi, ktoré mu užívateľ odošle pomocou sériovej linky sprostredkovanej bluetooth modulom. Po zapnutí robota je robot v standby režime. V tomto režime iba bliká kontrolná zelená LED s frekvenciou 1HZ a po sériovej linke odosila 0xFF aby užívateľ vedeľ, že sa podarilo nadviazať spojenie s robotom.
-Aktiváciou robota príkazom x sa robot začne pohybovať žiadaným smerom, ktorý je defaultne nastavený na Sever.
-Protokol ovládania robota
-x - aktivuj/deaktivuj robot
-d - spusti debug
-c() - zmen smerovanie robota. 
+Robot vykonáva príkazi, ktoré mu užívateľ odošle pomocou sériovej linky sprostredkovanej bluetooth modulom. Po zapnutí robota je robot v standby režime. V tomto režime iba bliká kontrolná zelená LED s frekvenciou 1HZ a po sériovej linke odosila 0xFF, aby užívateľ vedeľ, že sa podarilo nadviazať spojenie s robotom.
+Aktiváciou robota príkazom x sa robot začne pohybovať žiadaným smerom, ktorý je defaultne nastavený na Sever a bude obchádzať prípadné prekážky.
+
+### Protokol ovládania robota
+Pre nadviazanie spojenia s robotom je potrebné spustiť na PC serial terminal a pripojiť sa na príslušný virtuálny sériový port. Potom je tento port možné otvoriť a začať komunikáciu s robotom.
+
+x - aktivuj/deaktivuj robot<br>
+d - spusti debug<br>
+c() - zmen smerovanie robota. <br>
 Ovládanie smeru robota<br>
 c0 - sever<br>
 c1 - severo-západ<br>

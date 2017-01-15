@@ -1,6 +1,6 @@
 # Semestrálny projekt predmetu vnorené riadiace systémy
 
-Vitajte vo wiki projektu vrs_projekt_bug0! Táto wiki obsahuje programátorskú a používateľskú dokumentáciu, ďalej obsahuje úlohy prispievateľov. Programátorska dokumentácia je dostupná priamo v zdrojových kódoch
+Vitajte vo wiki projektu vrs_projekt_bug0! Táto wiki obsahuje programátorskú a používateľskú dokumentáciu, ďalej obsahuje úlohy prispievateľov. Programátorska dokumentácia je dostupná priamo v zdrojových kódoch.
 
 ## Obsah
 * [Špecifikácia projektu](https://github.com/Smadas/vrs_projekt_bug0/wiki/%C5%A0pecifik%C3%A1cia-projektu)
